@@ -653,7 +653,7 @@ fraction, so it has no denominator to be a percentage of.
 
 ### Pricing in one paragraph
 
-Subscriptions from $0.002 per render. Without one, $0.05 per render, the same rate
+Subscriptions from $0.002 per render. Without one, from $0.05 per render, the same rate
 standalone mockup APIs charge on a paid plan. The first payment into the balance is
 at least $5. Photo mockups and video are priced by
 what they cost to produce, not at the flat render rate. A new
