@@ -658,9 +658,9 @@ standalone mockup APIs charge on a paid plan. The first payment into the balance
 at least $5. Photo mockups and video are priced by
 what they cost to produce, not at the flat render rate. A new
 account gets 500 credits once, with no card required to spend them, but until a card
-is verified its renders are watermarked and capped at 1,024 px, it can keep 5 PSD
+is verified its renders are capped at 1,024 px, it can keep 5 PSD
 templates, and one render runs at a time. Funding the $5 minimum lifts every one of
-those: the watermark and the width cap come off, the stored-template limit goes to
+those: the width cap comes off, the stored-template limit goes to
 150, and renders run 25 at a time alongside 10 concurrent uploads. There is no
 separate "free plan": that account is on the pay-as-you-go tier, unfunded.
 
