@@ -661,7 +661,7 @@ account gets 500 credits once, with no card required to spend them, but until a 
 is verified its renders are capped at 1,024 px, it can keep 5 PSD
 templates, and one render runs at a time. Funding the $5 minimum lifts every one of
 those: the width cap comes off, the stored-template limit goes to
-150, and renders run 25 at a time alongside 10 concurrent uploads. There is no
+500, and renders run 25 at a time alongside 10 concurrent uploads. There is no
 separate "free plan": that account is on the pay-as-you-go tier, unfunded.
 
 ## Configuration
